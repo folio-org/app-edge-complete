@@ -1,16 +1,12 @@
 {
-  "id" : "app-edge-complete-2.2.12",
+  "id" : "app-edge-complete-2.2.13",
   "name" : "app-edge-complete",
-  "version" : "2.2.12",
+  "version" : "2.2.13",
   "description" : "Application comprised of Folio edge modules",
   "modules" : [ {
-    "id" : "edge-courses-1.7.3",
-    "name" : "edge-courses",
-    "version" : "1.7.3"
-  }, {
-    "id" : "edge-erm-1.5.3",
-    "name" : "edge-erm",
-    "version" : "1.5.3"
+    "id" : "edge-ncip-1.11.4",
+    "name" : "edge-ncip",
+    "version" : "1.11.4"
   }, {
     "id" : "edge-connexion-1.5.1",
     "name" : "edge-connexion",
@@ -32,9 +28,13 @@
     "name" : "edge-patron",
     "version" : "5.4.2"
   }, {
-    "id" : "edge-ncip-1.11.3",
-    "name" : "edge-ncip",
-    "version" : "1.11.3"
+    "id" : "edge-courses-1.7.3",
+    "name" : "edge-courses",
+    "version" : "1.7.3"
+  }, {
+    "id" : "edge-erm-1.5.3",
+    "name" : "edge-erm",
+    "version" : "1.5.3"
   } ],
   "uiModules" : [ ],
   "dependencies" : [ {
@@ -334,7 +334,7 @@
       }
     }
   }, {
-    "id" : "edge-ncip-1.11.3",
+    "id" : "edge-ncip-1.11.4",
     "name" : "Edge NCIP",
     "requires" : [ {
       "id" : "ncip",
@@ -346,7 +346,7 @@
     "provides" : [ ],
     "permissionSets" : [ ],
     "launchDescriptor" : {
-      "dockerImage" : "folioorg/edge-ncip:1.11.3",
+      "dockerImage" : "folioorg/edge-ncip:1.11.4",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
