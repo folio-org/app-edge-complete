@@ -1,12 +1,12 @@
 {
-  "id" : "app-edge-complete-2.3.0-SNAPSHOT.100200000011291",
+  "id" : "app-edge-complete-2.3.0-SNAPSHOT.100200000011292",
   "name" : "app-edge-complete",
-  "version" : "2.3.0-SNAPSHOT.100200000011291",
+  "version" : "2.3.0-SNAPSHOT.100200000011292",
   "description" : "Application comprised of Folio edge modules",
   "modules" : [ {
-    "id" : "edge-caiasoft-3.1.0-SNAPSHOT.2102",
-    "name" : "edge-caiasoft",
-    "version" : "3.1.0-SNAPSHOT.2102"
+    "id" : "edge-sip2-4.1.0-SNAPSHOT.2170",
+    "name" : "edge-sip2",
+    "version" : "4.1.0-SNAPSHOT.2170"
   }, {
     "id" : "edge-connexion-1.6.0-SNAPSHOT.2031",
     "name" : "edge-connexion",
@@ -16,9 +16,9 @@
     "name" : "edge-dematic",
     "version" : "3.1.0-SNAPSHOT.2134"
   }, {
-    "id" : "edge-sip2-4.1.0-SNAPSHOT.2146",
-    "name" : "edge-sip2",
-    "version" : "4.1.0-SNAPSHOT.2146"
+    "id" : "edge-caiasoft-3.1.0-SNAPSHOT.2102",
+    "name" : "edge-caiasoft",
+    "version" : "3.1.0-SNAPSHOT.2102"
   }, {
     "id" : "edge-patron-5.5.0-SNAPSHOT.2024",
     "name" : "edge-patron",
@@ -164,7 +164,7 @@
       }
     }
   }, {
-    "id" : "edge-sip2-4.1.0-SNAPSHOT.2146",
+    "id" : "edge-sip2-4.1.0-SNAPSHOT.2170",
     "name" : "SIP2 Module",
     "requires" : [ {
       "id" : "login",
@@ -222,7 +222,7 @@
       "description" : "To write the setting to mod-settings with edge-sip2 scope"
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/edge-sip2:4.1.0-SNAPSHOT.2146",
+      "dockerImage" : "folioci/edge-sip2:4.1.0-SNAPSHOT.2170",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
